@@ -67,7 +67,7 @@ namespace APIVerve.API.WebsiteScreenshot
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "url", new ValidationRule { Type = "string", Required = true, Format = "url" } },
+            { "url", new ValidationRule { Type = "string", Required = true } },
             { "type", new ValidationRule { Type = "string", Required = false } },
             { "width", new ValidationRule { Type = "number", Required = false, Min = 100, Max = 3840 } },
             { "height", new ValidationRule { Type = "number", Required = false, Min = 100, Max = 3840 } },

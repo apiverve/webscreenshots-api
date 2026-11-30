@@ -60,7 +60,7 @@ class Program
         var apiClient = new WebsiteScreenshotAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new WebsiteScreenshotQueryOptions {
-            Url = "https://ebay.com/",
+            Url = "https://example.com",
             Type = "png",
             Width = 1024,
             Height = 600,
@@ -128,7 +128,7 @@ public class Example
         var apiClient = new WebsiteScreenshotAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new WebsiteScreenshotQueryOptions {
-            Url = "https://ebay.com/",
+            Url = "https://example.com",
             Type = "png",
             Width = 1024,
             Height = 600,
@@ -164,7 +164,7 @@ public class Example
         var apiClient = new WebsiteScreenshotAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new WebsiteScreenshotQueryOptions {
-            Url = "https://ebay.com/",
+            Url = "https://example.com",
             Type = "png",
             Width = 1024,
             Height = 600,
@@ -205,7 +205,7 @@ public class Example
         var apiClient = new WebsiteScreenshotAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new WebsiteScreenshotQueryOptions {
-            Url = "https://ebay.com/",
+            Url = "https://example.com",
             Type = "png",
             Width = 1024,
             Height = 600,
@@ -265,7 +265,7 @@ public class Example
         apiClient.SetRetryDelay(2000);     // Wait 2 seconds between retries
 
         var queryOptions = new WebsiteScreenshotQueryOptions {
-            Url = "https://ebay.com/",
+            Url = "https://example.com",
             Type = "png",
             Width = 1024,
             Height = 600,
@@ -310,7 +310,7 @@ apiClient.AddCustomHeader("X-Custom-Header", "custom-value");
 apiClient.AddCustomHeader("X-Request-ID", Guid.NewGuid().ToString());
 
 var queryOptions = new WebsiteScreenshotQueryOptions {
-    Url = "https://ebay.com/",
+    Url = "https://example.com",
     Type = "png",
     Width = 1024,
     Height = 600,
@@ -340,7 +340,7 @@ apiClient.SetLogger(message =>
 });
 
 var queryOptions = new WebsiteScreenshotQueryOptions {
-    Url = "https://ebay.com/",
+    Url = "https://example.com",
     Type = "png",
     Width = 1024,
     Height = 600,
@@ -362,7 +362,7 @@ apiClient.SetMaxRetries(3);           // Retry up to 3 times (default: 0, max: 3
 apiClient.SetRetryDelay(1500);        // Wait 1.5 seconds between retries (default: 1000ms)
 
 var queryOptions = new WebsiteScreenshotQueryOptions {
-    Url = "https://ebay.com/",
+    Url = "https://example.com",
     Type = "png",
     Width = 1024,
     Height = 600,
@@ -378,7 +378,7 @@ The API client implements `IDisposable` for proper resource cleanup:
 
 ```csharp
 var queryOptions = new WebsiteScreenshotQueryOptions {
-    Url = "https://ebay.com/",
+    Url = "https://example.com",
     Type = "png",
     Width = 1024,
     Height = 600,

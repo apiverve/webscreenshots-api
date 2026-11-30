@@ -11,7 +11,7 @@ namespace APIVerve.API.WebsiteScreenshot
     public class WebsiteScreenshotQueryOptions
     {
         /// <summary>
-        /// The URL of the web page to capture the screenshot (e.g., https://example.com)
+        /// The URL of the web page to capture the screenshot (a full URL or a bare domain such as example.com; https:// is assumed when no scheme is given)
         /// </summary>
         [JsonProperty("url")]
         public string Url { get; set; }
