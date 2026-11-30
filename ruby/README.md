@@ -36,7 +36,7 @@ client = APIVerve::Webscreenshots::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
 response = client.execute({
-  url: "https://ebay.com/",
+  url: "https://example.com",
   type: "png",
   width: 1024,
   height: 600,
@@ -52,7 +52,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ url: "https://ebay.com/", type: "png", width: 1024, height: 600, fullpage: false })
+  response = client.execute({ url: "https://example.com", type: "png", width: 1024, height: 600, fullpage: false })
   puts response["data"]
 rescue APIVerve::Webscreenshots::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"

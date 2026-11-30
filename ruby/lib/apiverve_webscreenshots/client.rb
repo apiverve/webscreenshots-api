@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Webscreenshots::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ url: "https://ebay.com/", type: "png", width: 1024, height: 600, fullpage: false })
+    #   response = client.execute({ url: "https://example.com", type: "png", width: 1024, height: 600, fullpage: false })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/webscreenshots?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'url' => { type: 'string', required: true, format: 'url' }, 'type' => { type: 'string', required: false }, 'width' => { type: 'number', required: false, min: 100, max: 3840 }, 'height' => { type: 'number', required: false, min: 100, max: 3840 }, 'fullpage' => { type: 'boolean', required: false }, 'selector' => { type: 'string', required: false, max_length: 200 }, 'delay' => { type: 'number', required: false, min: 0, max: 5000 }, 'waituntil' => { type: 'string', required: false }, 'quality' => { type: 'number', required: false, min: 1, max: 100 } }
+      VALIDATION_RULES = { 'url' => { type: 'string', required: true }, 'type' => { type: 'string', required: false }, 'width' => { type: 'number', required: false, min: 100, max: 3840 }, 'height' => { type: 'number', required: false, min: 100, max: 3840 }, 'fullpage' => { type: 'boolean', required: false }, 'selector' => { type: 'string', required: false, max_length: 200 }, 'delay' => { type: 'number', required: false, min: 0, max: 5000 }, 'waituntil' => { type: 'string', required: false }, 'quality' => { type: 'number', required: false, min: 1, max: 100 } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
