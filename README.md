@@ -31,7 +31,7 @@ The Website Screenshot API provides a simple, reliable way to integrate website 
 async function callWebsiteScreenshotAPI() {
     try {
         const requestBody = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -64,7 +64,7 @@ curl -X POST "https://api.apiverve.com/v1/webscreenshots" \
   -H "x-api-key: YOUR_API_KEY_HERE" \
   -H "Content-Type: application/json" \
   -d '{
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,

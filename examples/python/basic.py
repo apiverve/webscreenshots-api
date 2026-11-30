@@ -19,7 +19,7 @@ def call_webscreenshots_api():
     try:
         # Request body
         request_body &#x3D; {
-    &#x27;url&#x27;: &#x27;https://ebay.com/&#x27;,
+    &#x27;url&#x27;: &#x27;https://example.com&#x27;,
     &#x27;type&#x27;: &#x27;png&#x27;,
     &#x27;width&#x27;: 1024,
     &#x27;height&#x27;: 600,

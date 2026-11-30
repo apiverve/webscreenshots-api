@@ -14,7 +14,7 @@ public class BasicExample {
         try {
             // Request body
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
-        parameters.put(&quot;url&quot;, &quot;https://ebay.com/&quot;);
+        parameters.put(&quot;url&quot;, &quot;https://example.com&quot;);
         parameters.put(&quot;type&quot;, &quot;png&quot;);
         parameters.put(&quot;width&quot;, 1024);
         parameters.put(&quot;height&quot;, 600);

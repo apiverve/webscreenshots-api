@@ -30,7 +30,7 @@ namespace APIVerve.Examples
                 client.DefaultRequestHeaders.Add("x-api-key", API_KEY);
 
                 // Request body
-                var requestBody &#x3D; new { url &#x3D; &quot;https://ebay.com/&quot;, type &#x3D; &quot;png&quot;, width &#x3D; 1024, height &#x3D; 600, fullpage &#x3D; false };
+                var requestBody &#x3D; new { url &#x3D; &quot;https://example.com&quot;, type &#x3D; &quot;png&quot;, width &#x3D; 1024, height &#x3D; 600, fullpage &#x3D; false };
 
                 var jsonContent = JsonSerializer.Serialize(requestBody);
                 var content = new StringContent(jsonContent, Encoding.UTF8, "application/json");

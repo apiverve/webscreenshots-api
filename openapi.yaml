@@ -71,8 +71,9 @@ paths:
                 url:
                   type: string
                   description: >-
-                    The URL of the web page to capture the screenshot (e.g.,
-                    https://example.com)
+                    The URL of the web page to capture the screenshot (a full
+                    URL or a bare domain such as example.com; https:// is
+                    assumed when no scheme is given)
                 type:
                   type: string
                   description: The image format for the screenshot
@@ -123,7 +124,7 @@ components:
 security:
   - api_key: []
 sampleRequest:
-  url: https://ebay.com/
+  url: https://example.com
   type: png
   width: 1024
   height: 600

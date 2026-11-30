@@ -15,7 +15,7 @@ async function callWebsiteScreenshotAPI() {
   try {
     // Request body
     const requestBody &#x3D; {
-    &quot;url&quot;: &quot;https://ebay.com/&quot;,
+    &quot;url&quot;: &quot;https://example.com&quot;,
     &quot;type&quot;: &quot;png&quot;,
     &quot;width&quot;: 1024,
     &quot;height&quot;: 600,
