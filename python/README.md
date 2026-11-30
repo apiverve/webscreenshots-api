@@ -44,7 +44,7 @@ from apiverve_websitescreenshot.apiClient import WebscreenshotsAPIClient
 api = WebscreenshotsAPIClient("[YOUR_API_KEY]")
 
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -88,7 +88,7 @@ Using the API client, you can perform requests to the API.
 
 ```python
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -138,7 +138,7 @@ from apiverve_websitescreenshot.apiClient import WebscreenshotsAPIClient, Webscr
 api = WebscreenshotsAPIClient("[YOUR_API_KEY]")
 
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -165,7 +165,7 @@ from apiverve_websitescreenshot.apiClient import WebscreenshotsAPIClient, Webscr
 api = WebscreenshotsAPIClient("[YOUR_API_KEY]")
 
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -205,7 +205,7 @@ The client supports the context manager protocol for automatic resource cleanup:
 from apiverve_websitescreenshot.apiClient import WebscreenshotsAPIClient, WebscreenshotsAPIClientError
 
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -237,7 +237,7 @@ from apiverve_websitescreenshot.apiClient import WebscreenshotsAPIClient
 api = WebscreenshotsAPIClient("[YOUR_API_KEY]", debug=True)
 
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,
@@ -258,7 +258,7 @@ from apiverve_websitescreenshot.apiClient import WebscreenshotsAPIClient
 api = WebscreenshotsAPIClient("[YOUR_API_KEY]")
 
 query = {
-    "url": "https://ebay.com/",
+    "url": "https://example.com",
     "type": "png",
     "width": 1024,
     "height": 600,

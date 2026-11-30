@@ -24,7 +24,7 @@ class ValidationError(WebscreenshotsAPIClientError):
 class WebscreenshotsAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "url": {"type": "string", "required": True, "format": "url"},
+        "url": {"type": "string", "required": True},
         "type": {"type": "string", "required": False, "default": "png"},
         "width": {"type": "number", "required": False, "min": 100, "max": 3840, "default": "1920"},
         "height": {"type": "number", "required": False, "min": 100, "max": 3840, "default": "1080"},
