@@ -57,7 +57,7 @@ Using the API is simple. All you have to do is make a request. The API will retu
 
 ```javascript
 var query = {
-  "url": "https://ebay.com/",
+  "url": "https://example.com",
   "type": "png",
   "width": 1024,
   "height": 600,
@@ -81,7 +81,7 @@ You can also use promises to make requests. The API returns a promise that you c
 
 ```javascript
 var query = {
-  "url": "https://ebay.com/",
+  "url": "https://example.com",
   "type": "png",
   "width": 1024,
   "height": 600,
@@ -106,7 +106,7 @@ You can also use async/await to make requests. The API returns a promise that yo
 ```javascript
 async function makeRequest() {
     var query = {
-  "url": "https://ebay.com/",
+  "url": "https://example.com",
   "type": "png",
   "width": 1024,
   "height": 600,

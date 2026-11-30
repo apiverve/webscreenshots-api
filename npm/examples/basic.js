@@ -15,7 +15,7 @@ const api = new webscreenshotsAPI({
 
 // Example query
 var query = {
-  "url": "https://ebay.com/",
+  "url": "https://example.com",
   "type": "png",
   "width": 1024,
   "height": 600,
