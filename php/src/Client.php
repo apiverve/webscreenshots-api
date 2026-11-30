@@ -15,7 +15,7 @@ use APIVerve\Webscreenshots\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['url' => 'https://ebay.com/', 'type' => 'png', 'width' => 1024, 'height' => 600, 'fullpage' => false]);
+ * $response = $client->execute(['url' => 'https://example.com', 'type' => 'png', 'width' => 1024, 'height' => 600, 'fullpage' => false]);
  * print_r($response);
  * ```
  *
@@ -34,7 +34,7 @@ class Client
      * Validation rules for parameters
      */
     private const VALIDATION_RULES = [
-        'url' => ['type' => 'string', 'required' => true, 'format' => 'url'],
+        'url' => ['type' => 'string', 'required' => true],
         'type' => ['type' => 'string', 'required' => false],
         'width' => ['type' => 'number', 'required' => false, 'min' => 100, 'max' => 3840],
         'height' => ['type' => 'number', 'required' => false, 'min' => 100, 'max' => 3840],

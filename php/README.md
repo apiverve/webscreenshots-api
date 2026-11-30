@@ -28,7 +28,7 @@ $client = new Client('YOUR_API_KEY');
 
 // Make a request
 $response = $client->execute([
-    'url' => 'https://ebay.com/',
+    'url' => 'https://example.com',
     'type' => 'png',
     'width' => 1024,
     'height' => 600,
@@ -48,7 +48,7 @@ use APIVerve\Webscreenshots\Exceptions\APIException;
 use APIVerve\Webscreenshots\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['url' => 'https://ebay.com/', 'type' => 'png', 'width' => 1024, 'height' => 600, 'fullpage' => false]);
+    $response = $client->execute(['url' => 'https://example.com', 'type' => 'png', 'width' => 1024, 'height' => 600, 'fullpage' => false]);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
